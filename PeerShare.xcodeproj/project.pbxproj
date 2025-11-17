@@ -11,9 +11,34 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		05425EA22D671F5200E3246C /* PeerShare */ = {
+		05425EA22D671F5200E3246C /* App */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = PeerShare;
+			path = App;
+			sourceTree = "<group>";
+		};
+		0566ADD52D6AE9410077D3A4 /* Common */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Common;
+			sourceTree = "<group>";
+		};
+		059DF8C82D67D9720083804A /* Resources */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		059DF8C92D67D9770083804A /* Components */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Components;
+			sourceTree = "<group>";
+		};
+		059DF8CA2D67D97A0083804A /* Core */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Core;
+			sourceTree = "<group>";
+		};
+		059DF8CD2D67D9A20083804A /* Features */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Features;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +57,12 @@
 		05425E972D671F5200E3246C = {
 			isa = PBXGroup;
 			children = (
-				05425EA22D671F5200E3246C /* PeerShare */,
+				05425EA22D671F5200E3246C /* App */,
+				059DF8CD2D67D9A20083804A /* Features */,
+				059DF8CA2D67D97A0083804A /* Core */,
+				059DF8C92D67D9770083804A /* Components */,
+				059DF8C82D67D9720083804A /* Resources */,
+				0566ADD52D6AE9410077D3A4 /* Common */,
 				05425EA12D671F5200E3246C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -61,7 +91,12 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				05425EA22D671F5200E3246C /* PeerShare */,
+				05425EA22D671F5200E3246C /* App */,
+				0566ADD52D6AE9410077D3A4 /* Common */,
+				059DF8C82D67D9720083804A /* Resources */,
+				059DF8C92D67D9770083804A /* Components */,
+				059DF8CA2D67D97A0083804A /* Core */,
+				059DF8CD2D67D9A20083804A /* Features */,
 			);
 			name = PeerShare;
 			packageProductDependencies = (
@@ -251,7 +286,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"PeerShare/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "";
 				DEVELOPMENT_TEAM = 8KPXZ859S7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -280,7 +315,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"PeerShare/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "";
 				DEVELOPMENT_TEAM = 8KPXZ859S7;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
